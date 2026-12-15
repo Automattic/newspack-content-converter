@@ -109,7 +109,7 @@ class VideoPatcher extends PatcherAbstract implements PatcherInterface {
 	private function patch_video_src_attribute( $html_element, $blocks_element ) {
 
 		// Extract the specific src attribute from HTML [video][/video] element.
-		// Different possible names of the src attributes" https://en.support.wordpress.com/accepted-filetypes/#video .
+		// Different possible names of the src attributes: https://en.support.wordpress.com/accepted-filetypes/#video .
 		$possible_src_attributes = [ 'm4v', 'mp4', 'mov', 'wmv', 'avi', 'mpg', 'ogv', '3gp', '3g2' ];
 		foreach ( $possible_src_attributes as $attribute_name ) {
 			$attribute_value = $this->square_brackets_element_manipulator->get_attribute_value( $attribute_name, $html_element );

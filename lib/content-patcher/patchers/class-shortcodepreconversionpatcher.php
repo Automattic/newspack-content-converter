@@ -30,7 +30,7 @@ class ShortcodePreconversionPatcher extends PreconversionPatcherAbstract {
 	}
 
 	/**
-	 * Detects certain shortcode elements, and if they're inline with preceeding text, adds a line break so that the shortcode
+	 * Detects certain shortcode elements, and if they're inline with preceding text, adds a line break so that the shortcode
 	 * is at the beginning of the line. This is necessary for Gutenberg to convert these shortcodes properly.
 	 *
 	 * @param string $html HTML source before conversion to blocks.
