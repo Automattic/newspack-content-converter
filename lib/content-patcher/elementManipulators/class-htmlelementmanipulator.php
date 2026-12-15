@@ -15,7 +15,7 @@ namespace NewspackContentConverter\ContentPatcher\ElementManipulators;
 class HtmlElementManipulator {
 
 	/**
-	 * Regex pattern to match all occurences of an HTML element which uses a closing tag.
+	 * Regex pattern to match all occurrences of an HTML element which uses a closing tag.
 	 * The element name/designation needs to be substituted by sprintf().
 	 *
 	 * For example, can match all paragraph elements:
@@ -33,7 +33,7 @@ class HtmlElementManipulator {
 		|xims';
 
 	/**
-	 * Regex pattern to match all occurences of a self closing HTML element.
+	 * Regex pattern to match all occurrences of a self closing HTML element.
 	 * The element name/designation needs to be substituted by sprintf().
 	 *
 	 * For example, can match all image elements:

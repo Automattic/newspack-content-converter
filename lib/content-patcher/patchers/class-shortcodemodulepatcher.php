@@ -35,7 +35,7 @@ class ShortcodeModulePatcher extends PatcherAbstract implements PatcherInterface
 	private $wp_block_manipulator;
 
 	/**
-	 * VideoPatcher constructor.
+	 * ShortcodeModulePatcher constructor.
 	 */
 	public function __construct() {
 		$this->square_brackets_element_manipulator = new SquareBracketsElementManipulator();
@@ -71,7 +71,7 @@ class ShortcodeModulePatcher extends PatcherAbstract implements PatcherInterface
 	}
 
 	/**
-	 * Convert a shortcode block with the Lorgo theme's module shortcode into a pullquote block.
+	 * Convert a shortcode block with the Largo theme's module shortcode into a pullquote block.
 	 *
 	 * @param string $block Raw block content.
 	 * @return string New block content.

@@ -135,7 +135,7 @@ class CaptionImgPatcher extends PatcherAbstract implements PatcherInterface {
 
 		// Check if <figure> already contains the '$caption</figcaption>' -- not to patch twice.
 		// To check whether caption already exists in the element, applying a cleanup of characters for easier comparison (eg. the
-		// HTML double quotes get transformed to fancy quotes in blocks, so we need to equalize these before comoparing them).
+		// HTML double quotes get transformed to fancy quotes in blocks, so we need to equalize these before comparing them).
 		$pattern_clean_for_comparison  = '/[^a-zA-Z0-9\<\>\!=\/]/';
 		$caption_for_comparison        = preg_replace( $pattern_clean_for_comparison, '', $caption );
 		$figure_element_for_comparison = preg_replace( $pattern_clean_for_comparison, '', $figure_element );

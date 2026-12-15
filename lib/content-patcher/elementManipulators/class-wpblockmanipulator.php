@@ -1,6 +1,6 @@
 <?php
 /**
- * Manipulator for Gutenber Block elements.
+ * Manipulator for Gutenberg Block elements.
  *
  * @package Newspack
  */
@@ -52,7 +52,7 @@ class WpBlockManipulator {
 	 * @param string $block_name Block name to search for (match).
 	 * @param string $subject Blocks content source in which to search for blocks.
 	 *
-	 * @return array|null| $matches from the preg_match_all() or null.
+	 * @return array|null $matches from the preg_match_all() or null.
 	 */
 	public function match_wp_block( $block_name, $subject ) {
 
@@ -68,7 +68,7 @@ class WpBlockManipulator {
 	 * Uses preg_match_all() with the PREG_OFFSET_CAPTURE option, and returns its $match.
 	 *
 	 * @param string $block_name Block name/designation to search for.
-	 * @param string $subject    The Block source in which to search for the block occurences.
+	 * @param string $subject    The Block source in which to search for the block occurrences.
 	 *
 	 * @return array|null The `$matches` array as set by preg_match_all() with the PREG_OFFSET_CAPTURE option, or null if no matches found.
 	 */
@@ -106,7 +106,7 @@ class WpBlockManipulator {
 
 	/**
 	 * Adds an attribute to the block element's header.
-	 * It doesn't check whethet the attribute already exists, simply appends it to the block definition.
+	 * It doesn't check whether the attribute already exists, simply appends it to the block definition.
 	 *
 	 * @param string $block_element The block element, accepts a multiline string.
 	 * @param string $attribute_name Attribute name.

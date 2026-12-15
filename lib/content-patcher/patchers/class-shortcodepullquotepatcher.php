@@ -34,7 +34,7 @@ class ShortcodePullquotePatcher extends PatcherAbstract implements PatcherInterf
 	private $wp_block_manipulator;
 
 	/**
-	 * VideoPatcher constructor.
+	 * ShortcodePullquotePatcher constructor.
 	 */
 	public function __construct() {
 		$this->square_brackets_element_manipulator = new SquareBracketsElementManipulator();
@@ -74,7 +74,7 @@ class ShortcodePullquotePatcher extends PatcherAbstract implements PatcherInterf
 	 *
 	 * The pullquote's 'author' attribute gets converted to a <cite> element, e.g.
 	 *      <!-- wp:shortcode -->
-	 *          [pullquote author"Arthur Author"]pulled text[\pullquote]
+	 *          [pullquote author="Arthur Author"]pulled text[/pullquote]
 	 *      <!-- /wp:shortcode -->
 	 * gets converted to
 	 *      <!-- wp:pullquote {"align":"left"} -->

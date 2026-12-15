@@ -1,6 +1,6 @@
 <?php
 /**
- * Patcher for the image elements.
+ * Patcher for the blockquote elements.
  *
  * @package Newspack
  */

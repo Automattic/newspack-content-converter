@@ -75,9 +75,9 @@ class Converter {
 			// Decode blocks as the very last thing.
 			[ ContentPatcher\Patchers\BlockDecodePatcher::class, 'patch_blocks_contents' ],
 		];
-		foreach ( $postconversion_filters as $ostconversion_filter ) {
-			$class  = $ostconversion_filter[0];
-			$method = $ostconversion_filter[1];
+		foreach ( $postconversion_filters as $postconversion_filter ) {
+			$class  = $postconversion_filter[0];
+			$method = $postconversion_filter[1];
 			if ( class_exists( $class ) && method_exists( $class, $method ) ) {
 				$object = new $class();
 				add_filter( 'ncc_filter_blocks_after_conversion', [ $object, $method ], 10, 3 );
